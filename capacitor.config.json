@@ -1,0 +1,6 @@
+{
+  "appId": "com.massinha.strike",
+  "appName": "Massinha Strike",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
